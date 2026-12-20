@@ -57,7 +57,7 @@ export default function HeroComponent() {
                       {/* ===============Iframe Popup=============== */}
                       <div id="iframe" className={`${isOpenPopup ? "open" : ""}`} onClick={handleClose}>
                          <button onClick={handleClose} className="sovclose" id="searchClose"><i className="fas fa-times"></i></button>
-                     <div  className={`tutorial container text-center my-5 ratio ratio-21x9`}>
+                     <div  className={`tutorial container text-center my-5 ratio ratio-16x9`}>
                        {isOpenPopup && <iframe width="560" height="315" src={linkVideo} title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>}
                      </div>
                   </div>
