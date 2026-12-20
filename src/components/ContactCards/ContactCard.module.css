@@ -1,0 +1,43 @@
+.main-card{
+    background:var(--dark);
+    border-radius:18px;
+    padding:36px
+}
+
+.h4{
+    color: #fff;
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+.p{
+    color:rgba(255,255,255,.55);
+    font-size:.85rem;
+    margin-bottom:26px;
+}
+
+.icon{
+    width:46px;
+    height:46px;
+    border-radius:11px;
+    background:rgba(232,40,26,.2);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:var(--primary);
+    font-size:1.1rem;
+    flex-shrink:0
+}
+
+.strong{
+    display:block;
+    color:#ccc;
+    font-size:.78rem;
+    text-transform:uppercase;
+    letter-spacing:.8px
+}
+
+.span{
+    color:#fff;
+    font-size:.87rem;
+}
